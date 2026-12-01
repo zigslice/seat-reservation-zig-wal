@@ -1,0 +1,14 @@
+seat-reservation-zig-wal
+Copyright (c) 2026 ZigSlice contributors
+
+Independent Zig implementation of the MarchLiu seat-distribution exercise:
+https://github.com/MarchLiu/seat-distribution
+Upstream reference: b507a462d539881d69e4f6afc98ae20969ada87c (MIT, MarchLiu).
+
+Algorithms, HTTP semantics, WAL layout, histogram layout and static
+status assets are ported from https://github.com/zigslice/seat-reservation-go-wal
+reference commit a88575aa3b3fde1381aff0a9b5581805fe48ce9c (MIT, ZigSlice).
+The static assets are copied with attribution; the page title names Zig. No Go code runs in the Zig service/client.
+
+The Zig implementation links the operating system C ABI for sockets, clocks,
+threads and file operations. There is no third-party HTTP/database dependency.

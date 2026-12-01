@@ -1,0 +1,10 @@
+.zig-cache/
+zig-out/
+results/
+run/
+__pycache__/
+*.wal
+*.log
+*.prof
+.DS_Store
+.env
